@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danjumma Adamu - Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======== HEADER ======== -->
+    <header class="header">
+        <div class="logo">Danjumma</div>
+
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- ======== HERO SECTION ======== -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Hello, I'm <span>Danjumma Adamu</span></h1>
+            <p>A Frontend Developer skilled in HTML, CSS, and JavaScript.</p>
+            <a href="#contact" class="cta-btn">Hire Me</a>
+        </div>
+    </section>
+
+
+    <!-- ======== ABOUT SECTION ======== -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <img src="images/profile.jpg" alt="Profile picture" class="profile-img">
+
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>
+                    Hi, I'm <strong>Danjumma Adamu</strong>. I studied Computer Science at WUFPIBK 
+                    and graduated with Upper Credit. I am currently a 200-level Computer Science 
+                    student at Federal University Birnin Kebbi (FUBK). I build clean, responsive 
+                    and user-friendly web interfaces using HTML, CSS, and JavaScript.
+                </p>
+
+                <h3>Skills</h3>
+                <ul class="skills">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ======== PROJECTS SECTION ======== -->
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-grid">
+
+            <!-- Project 1 -->
+            <div class="project-card">
+                <img src="images/project1.jpg" alt="Project 1">
+                <h3>Project One</h3>
+                <p>A simple and clean web interface built using HTML and CSS.</p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <img src="images/project2.jpg" alt="Project 2">
+                <h3>Project Two</h3>
+                <p>A modern landing page designed with responsive layout principles.</p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <img src="images/project3.jpg" alt="Project 3">
+                <h3>Project Three</h3>
+                <p>A JavaScript-powered interactive webpage showcasing dynamic UI.</p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+
+        </div>
+    </section>
+
+
+<section class="contact" id="contact">
+    <div class="wrap">
+        <main class="card" role="main" aria-labelledby="contact-heading">
+            <header>
+                <div class="logo" aria-hidden="true">DA</div>
+                <div>
+                    <h2 id="contact-heading">Get In Touch</h2>
+                    <p class="lead">Feel free to send a message — I’ll get back to you as soon as possible.</p>
+                </div>
+            </header>
+            
+            <form class="contact-form" action="#" method="post">
+                <div class="row">
+                    <div>
+                        <label for="name">Full Name</label>
+                        <input id="name" name="name" type="text" placeholder="Danjumma Adamu" required>
+                    </div>
+                    
+                    <div>
+                        <label for="email">Email Address</label>
+                        <input id="email" name="email" type="email" placeholder="adamudanju40@gmail.com" required>
+                    </div>
+                    
+                    <div>
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="Write your message..."></textarea>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </div>
+            </form>
+        </main>
+    </div>
+</section>
+
+    <!-- ======== FOOTER ======== -->
+    <footer class="footer">
+        <p>© 2025 Danjumma Adamu. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
